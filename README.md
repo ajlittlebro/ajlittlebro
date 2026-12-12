@@ -1,5 +1,5 @@
 ### Hello everyone 👋, I'm [Alain](https://github.com/ajlittlebro) 👩‍💻
-#### I'm a ***Web Developer*** 🚀 from México.
+#### I'm a ***Developer*** 🚀 from México.
 *Software developer. Web Developer. Student. Mexican.*
 
 ✨ **Quick Facts**

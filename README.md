@@ -1,30 +1,33 @@
-### Hello everyone 👋, I'm [Alain](https://github.com/ajlittlebro) 👩‍💻
-#### I'm a ***Developer*** 🚀 from México.
-*Software developer. Web Developer. Student. Mexican.*
+## Alain Josué Tolentino Ibarra
 
-✨ **Quick Facts**
-- 🔭 I’m currently working on my knowledge. 
-- 🌱 I’m currently learning Astro in deep. 
-- ⚡ Fun fact: I love videogames🎮, food🍔, Youtube💻 and ILovePDF📑.
-- 🤍 Follow me on [![Twitter](https://img.shields.io/twitter/url/https/twitter.com/ajlittlebro.svg?style=social&label=Follow%20%40ajlittlebro)](https://twitter.com/ajlittlebro) if you are looking for a great person!
+**B.Sc. Software Technology Engineering** · Exchange student in Computer Science at **TU Dresden** (DAAD-KOSPIE scholarship) · Universidad Autónoma de Nuevo León, Mexico.
 
+Looking for a **mandatory software engineering internship (Pflichtpraktikum) in Germany**, full time, from late March 2027.
+Minimum-wage exempt under § 22 MiLoG · work permit under § 16b AufenthG.
 
+**Portfolio** → [alain-tolentino-portfolio.vercel.app](https://alain-tolentino-portfolio.vercel.app/) (DE) · [/en](https://alain-tolentino-portfolio.vercel.app/en/) (EN)
 
+---
 
+### What I work on
 
-📬 **How To Reach Me**
+| Area | Technologies |
+|---|---|
+| Web (full-stack) | React, Astro, Tailwind CSS, Node.js, Express, REST APIs, MySQL, Firebase |
+| Quality assurance | JUnit Jupiter, AssertJ, JaCoCo, SpotBugs, Playwright, Postman |
+| Security | SIEM/SOAR pipelines (Wazuh, Shuffle, TheHive), MITRE ATT&CK, NIST |
+| Machine learning | Python, TensorFlow / Keras, scikit-learn |
+| Languages | Java, TypeScript / JavaScript, Python, C#, C++, SQL |
 
-[<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/github.svg' alt='github' height='40'>](https://github.com/ajlittlebro)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/linkedin.svg' alt='linkedin' height='40'>](https://www.linkedin.com/in/alain-tolentinoi/)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/twitter.svg' alt='twitter' height='40'>](https://twitter.com/ajlittlebro)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/stackoverflow.svg' alt='stackoverflow' height='40'>](https://stackoverflow.com/users/22049362/ajlittlebro)  [<img src='https://cdn.jsdelivr.net/npm/simple-icons@3.0.1/icons/reddit.svg' alt='Reddit' height='40'>](https://www.reddit.com/user/ajlittlebro)  
+### Selected repositories
 
-🛠️ **Languages and Tools**
+- **[alain-tolentino-portfolio](https://github.com/ajlittlebro/alain-tolentino-portfolio)** — this portfolio. Astro + TypeScript, no client-side framework, Lighthouse 100/100/100/100, 24 end-to-end tests running in CI.
+- **[PWEB-APP-TIENDA](https://github.com/ajlittlebro/PWEB-APP-TIENDA)** — full-stack e-commerce: React 18, Node/Express, MySQL (15 tables, 18 triggers), JWT, Zod, Cloudinary.
+- **[Sistema-SISDON-Proyecto-TPOO](https://github.com/ajlittlebro/Sistema-SISDON-Proyecto-TPOO)** — C# / .NET WinForms sales and inventory system with ADO.NET and thermal ticket printing.
+- **[Juego-De-Mesa-Pensamiento-Creativo](https://github.com/ajlittlebro/Juego-De-Mesa-Pensamiento-Creativo)** — interactive educational board game, built in Scrum sprints.
 
-![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Astro](https://img.shields.io/badge/astro-%232C2052.svg?style=for-the-badge&logo=astro&logoColor=white) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
+### Languages
 
-![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
+Spanish (native) · English (C1) · German (B2, interDaF Leipzig)
 
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge&logo=microsoft-office&logoColor=white)
-
-![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-
-
-
+**Contact:** alain.tolentino@outlook.com · [LinkedIn](https://www.linkedin.com/in/alain-tolentinoi/)

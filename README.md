@@ -1,4 +1,4 @@
-## Alain Josué Tolentino Ibarra
+## Alain Tolentino
 
 **Student of Software Technology Engineering (B.Sc.)** at Universidad Autónoma de Nuevo León (UANL), Mexico · Exchange student in Computer Science at **TU Dresden** (DAAD-KOSPIE scholarship)
 
